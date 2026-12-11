@@ -57,8 +57,8 @@ A Laravel package that can be used for fetching favicons from websites.
 
 The package has been developed and tested to work with the following minimum requirements:
 
-- PHP 8.0
-- Laravel 8.0
+- PHP 8.1
+- Laravel 9.0
 
 ### Install the Package
 
@@ -511,7 +511,7 @@ composer larastan
 
 ## Security
 
-If you find any security related issues, please contact me directly at [mail@ashallendesign.co.uk](mailto:mail@ashallendesign.co.uk) to report it.
+See the [Security Policy](SECURITY.md) for guidance on reporting vulnerabilities privately.
 
 ## Contribution
 
